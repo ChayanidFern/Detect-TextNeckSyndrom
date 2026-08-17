@@ -1,0 +1,62 @@
+# ==========================================
+# Python Bytecode & Cache Files
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ==========================================
+# Virtual Environments
+# ==========================================
+venv/
+venv*/
+env/
+env*/
+.venv/
+.env
+
+# ==========================================
+# PyTorch & YOLO Large Weight Binaries
+# (ป้องกันการ Push โมเดลขนาดใหญ่ลง Git)
+# ==========================================
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.pb
+
+# ==========================================
+# YOLO Training Runs & Output Artifacts
+# ==========================================
+runs/
+out/
+
+# ==========================================
+# Dynamic Local History & Outputs
+# ==========================================
+posture_history.csv
+output_result.jpg
+output_video.mp4
+test_video.mp4
+
+# ==========================================
+# Dataset Subdirectories & Generated Batches
+# (ปลดล็อคเฉพาะไฟล์โครงสร้าง/โค้ด แต่บล็อกรูปภาพขนาดใหญ่)
+# ==========================================
+raw_images/
+data/images/train/
+data/images/val/
+data/labels/train/
+data/labels/val/
+
+# ==========================================
+# IDEs, Editors & System Garbage Files
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
