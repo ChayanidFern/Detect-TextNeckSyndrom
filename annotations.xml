@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <id>2300418</id>
+      <name>FHP- keypoint-detection-task-001</name>
+      <size>22</size>
+      <mode>annotation</mode>
+      <overlap>0</overlap>
+      <bugtracker/>
+      <created>2026-06-02 14:17:56.289138+00:00</created>
+      <updated>2026-06-02 14:42:15.950849+00:00</updated>
+      <subset>default</subset>
+      <start_frame>0</start_frame>
+      <stop_frame>21</stop_frame>
+      <frame_filter/>
+      <segments>
+        <segment>
+          <id>4067300</id>
+          <start>0</start>
+          <stop>21</stop>
+          <url>https://app.cvat.ai/api/tasks/2300418/dataset/export/api/jobs/4069049</url>
+        </segment>
+      </segments>
+      <owner>
+        <username>ChayanidFern</username>
+        <email>67092318@up.ac.th</email>
+      </owner>
+      <assignee/>
+      <labels>
+        <label>
+          <name>FHP</name>
+          <color>#6a2756</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+    </task>
+    <dumped>2026-06-02 14:54:54.033838+00:00</dumped>
+  </meta>
+  <image id="0" name="FMM1.png" width="1402" height="1122">
+    <box label="FHP" source="manual" occluded="0" xtl="481.63" ytl="13.78" xbr="1045.82" ybr="413.02" z_order="0">
+    </box>
+    <points label="FHP" source="manual" occluded="0" points="885.86,323.63;786.82,258.61;562.91,301.67" z_order="0">
+    </points>
+  </image>
+  <image id="1" name="FMM10.png" width="1536" height="1024">
+    <box label="FHP" source="manual" occluded="0" xtl="623.38" ytl="27.57" xbr="1165.80" ybr="441.56" z_order="0">
+    </box>
+    <points label="FHP" source="manual" occluded="0" points="761.47,292.13;851.95,235.75;1031.38,315.55" z_order="0">
+    </points>
+  </image>
+  <image id="2" name="FMM11.png" width="1402" height="1122">
+    <box label="FHP" source="manual" occluded="0" xtl="687.46" ytl="3.62" xbr="1209.80" ybr="491.30" z_order="0">
+    </box>
+    <points label="FHP" source="manual" occluded="0" points="821.22,234.68;939.97,223.15;1055.26,379.37" z_order="0">
+    </points>
+  </image>
+  <image id="3" name="FMM12.png" width="1536" height="1024">
+    <points label="FHP" source="manual" occluded="0" points="620.80,273.50;525.29,237.62;397.10,317.10" z_order="0">
+    </points>
+    <box label="FHP" source="manual" occluded="0" xtl="296.09" ytl="35.86" xbr="705.29" ybr="423.37" z_order="0">
+    </box>
+  </image>
+  <image id="4" name="FMM13.png" width="1402" height="1122">
+    <points label="FHP" source="manual" occluded="0" points="566.68,236.36;449.08,232.26;354.96,378.11" z_order="0">
+    </points>
+    <box label="FHP" source="manual" occluded="0" xtl="204.00" ytl="9.27" xbr="670.10" ybr="454.60" z_order="0">
+    </box>
+  </image>
+  <image id="5" name="FMM14.png" width="1536" height="1024">
+    <box label="FHP" source="manual" occluded="0" xtl="802.45" ytl="50.41" xbr="1253.06" ybr="420.25" z_order="0">
+    </box>
+    <points label="FHP" source="manual" occluded="0" points="918.20,275.80;1016.87,234.12;1145.77,320.58" z_order="0">
+    </points>
+  </image>
+  <image id="6" name="FMM15.png" width="1323" height="1189">
+    <points label="FHP" source="manual" occluded="0" points="698.45,299.42;825.16,246.09;1000.13,398.30" z_order="0">
+    </points>
+    <box label="FHP" source="manual" occluded="0" xtl="557.03" ytl="14.75" xbr="1141.00" ybr="501.17" z_order="0">
+    </box>
+  </image>
+  <image id="7" name="FMM16.png" width="1326" height="1187">
+    <points label="FHP" source="manual" occluded="0" points="515.11,283.80;396.99,248.37;256.75,424.51" z_order="0">
+    </points>
+    <box label="FHP" source="manual" occluded="0" xtl="135.31" ytl="23.52" xbr="619.61" ybr="488.81" z_order="0">
+    </box>
+  </image>
+  <image id="8" name="FMM17.png" width="1412" height="1114">
+    <box label="FHP" source="manual" occluded="0" xtl="689.20" ytl="68.40" xbr="1164.32" ybr="459.70" z_order="0">
+    </box>
+    <points label="FHP" source="manual" occluded="0" points="783.75,278.89;898.01,269.00;1010.50,416.81" z_order="0">
+    </points>
+  </image>
+  <image id="9" name="FMM18.png" width="1536" height="1024">
+    <points label="FHP" source="manual" occluded="0" points="751.53,273.30;848.20,219.46;999.58,332.21" z_order="0">
+    </points>
+    <box label="FHP" source="manual" occluded="0" xtl="639.88" ytl="19.49" xbr="1080.39" ybr="437.30" z_order="0">
+    </box>
+  </image>
+  <image id="10" name="FMM19.png" width="1323" height="1189">
+    <points label="FHP" source="manual" occluded="0" points="633.65,369.77;730.39,297.21;907.85,378.35" z_order="0">
+    </points>
+    <box label="FHP" source="manual" occluded="0" xtl="483.90" ytl="60.30" xbr="989.69" ybr="483.60" z_order="0">
+    </box>
+  </image>
+  <image id="11" name="FMM2.png" width="1402" height="1122">
+    <points label="FHP" source="manual" occluded="0" points="990.88,339.30;1094.22,322.51;1205.49,472.62" z_order="0">
+    </points>
+    <box label="FHP" source="manual" occluded="0" xtl="893.83" ytl="90.08" xbr="1276.08" ybr="538.40" z_order="0">
+    </box>
+  </image>
+  <image id="12" name="FMM20.png" width="1409" height="1116">
+    <points label="FHP" source="manual" occluded="0" points="594.57,261.67;488.42,258.36;371.67,407.62" z_order="0">
+    </points>
+    <box label="FHP" source="manual" occluded="0" xtl="266.15" ytl="30.98" xbr="665.63" ybr="480.39" z_order="0">
+    </box>
+  </image>
+  <image id="13" name="FMM21.png" width="1402" height="1122">
+    <box label="FHP" source="manual" occluded="0" xtl="214.24" ytl="29.44" xbr="666.07" ybr="452.58" z_order="0">
+    </box>
+    <points label="FHP" source="manual" occluded="0" points="538.46,243.38;421.38,245.96;337.79,396.97" z_order="0">
+    </points>
+  </image>
+  <image id="14" name="FMM22.png" width="1402" height="1122">
+    <box label="FHP" source="manual" occluded="0" xtl="758.59" ytl="16.46" xbr="1166.59" ybr="467.30" z_order="0">
+    </box>
+    <points label="FHP" source="manual" occluded="0" points="831.47,247.50;948.17,240.18;1044.60,382.90" z_order="0">
+    </points>
+  </image>
+  <image id="15" name="FMM3.png" width="1402" height="1122">
+    <points label="FHP" source="manual" occluded="0" points="694.29,285.85;577.07,282.88;406.13,422.14" z_order="0">
+    </points>
+    <box label="FHP" source="manual" occluded="0" xtl="309.50" ytl="29.17" xbr="768.05" ybr="505.10" z_order="0">
+    </box>
+  </image>
+  <image id="16" name="FMM4.png" width="1408" height="768">
+    <points label="FHP" source="manual" occluded="0" points="868.70,211.49;955.33,212.01;1050.36,318.87" z_order="0">
+    </points>
+    <box label="FHP" source="manual" occluded="0" xtl="835.66" ytl="76.83" xbr="1108.62" ybr="385.85" z_order="0">
+    </box>
+  </image>
+  <image id="17" name="FMM5.png" width="1402" height="1122">
+    <box label="FHP" source="manual" occluded="0" xtl="309.61" ytl="65.29" xbr="648.47" ybr="465.09" z_order="0">
+    </box>
+    <points label="FHP" source="manual" occluded="0" points="589.44,265.97;481.36,267.26;365.10,401.18" z_order="0">
+    </points>
+  </image>
+  <image id="18" name="FMM6.png" width="1402" height="1122">
+    <box label="FHP" source="manual" occluded="0" xtl="295.83" ytl="42.60" xbr="662.33" ybr="446.44" z_order="0">
+    </box>
+    <points label="FHP" source="manual" occluded="0" points="577.50,202.94;468.88,232.83;375.72,380.30" z_order="0">
+    </points>
+  </image>
+  <image id="19" name="FMM7.png" width="1408" height="768">
+    <box label="FHP" source="manual" occluded="0" xtl="491.22" ytl="85.08" xbr="699.85" ybr="325.72" z_order="0">
+    </box>
+    <points label="FHP" source="manual" occluded="0" points="666.40,199.06;591.76,206.45;510.68,309.79" z_order="0">
+    </points>
+  </image>
+  <image id="20" name="FMM8.png" width="1370" height="1148">
+    <box label="FHP" source="manual" occluded="0" xtl="250.82" ytl="45.73" xbr="617.17" ybr="424.86" z_order="0">
+    </box>
+    <points label="FHP" source="manual" occluded="0" points="555.01,218.98;438.96,231.21;340.50,377.70" z_order="0">
+    </points>
+  </image>
+  <image id="21" name="FMM9.png" width="1402" height="1122">
+    <box label="FHP" source="manual" occluded="0" xtl="290.02" ytl="48.96" xbr="769.93" ybr="574.51" z_order="0">
+    </box>
+    <points label="FHP" source="manual" occluded="0" points="669.33,319.10;522.59,326.44;410.54,528.53" z_order="0">
+    </points>
+  </image>
+<image id="22" name="MM1.png" width="1402" height="1122">
+    <box label="FHP" source="manual" occluded="0" xtl="635.40" ytl="87.65" xbr="1069.90" ybr="411.80" z_order="0">
+    </box>
+    <points label="FHP" source="manual" occluded="0" points="750.27,305.39;844.42,247.71;1012.26,308.74" z_order="0">
+    </points>
+  </image><image id="23" name="MM10.png" width="1402" height="1122">
+    <points label="FHP" source="manual" occluded="0" points="571.82,234.68;463.52,234.31;354.48,380.57" z_order="0">
+    </points>
+    <box label="FHP" source="manual" occluded="0" xtl="320.00" ytl="52.13" xbr="648.58" ybr="452.15" z_order="0">
+    </box>
+  </image><image id="24" name="MM11.png" width="1402" height="1122">
+    <points label="FHP" source="manual" occluded="0" points="784.70,242.20;887.83,226.26;1019.86,350.86" z_order="0">
+    </points>
+    <box label="FHP" source="manual" occluded="0" xtl="695.58" ytl="43.18" xbr="1055.10" ybr="394.43" z_order="0">
+    </box>
+  </image><image id="25" name="MM12.png" width="1402" height="1122">
+    <points label="FHP" source="manual" occluded="0" points="577.90,241.25;473.56,229.15;344.44,363.46" z_order="0">
+    </points>
+    <box label="FHP" source="manual" occluded="0" xtl="316.90" ytl="30.53" xbr="664.21" ybr="421.61" z_order="0">
+    </box>
+  </image><image id="26" name="MM13.png" width="1402" height="1122">
+    <points label="FHP" source="manual" occluded="0" points="816.51,215.89;917.10,205.99;1033.81,329.58" z_order="0">
+    </points>
+    <box label="FHP" source="manual" occluded="0" xtl="733.49" ytl="23.14" xbr="1067.18" ybr="374.39" z_order="0">
+    </box>
+  </image><image id="27" name="MM14.png" width="1402" height="1122">
+    <box label="FHP" source="manual" occluded="0" xtl="337.41" ytl="26.15" xbr="688.32" ybr="409.20" z_order="0">
+    </box>
+    <points label="FHP" source="manual" occluded="0" points="598.05,233.01;490.13,218.12;361.74,346.78" z_order="0">
+    </points>
+  </image><image id="28" name="MM15.png" width="1402" height="1122">
+    <points label="FHP" source="manual" occluded="0" points="817.53,234.67;916.68,209.27;1058.67,321.36" z_order="0">
+    </points>
+    <box label="FHP" source="manual" occluded="0" xtl="686.63" ytl="22.74" xbr="1103.79" ybr="381.34" z_order="0">
+    </box>
+  </image><image id="29" name="MM16.png" width="1402" height="1122">
+    <points label="FHP" source="manual" occluded="0" points="593.77,235.32;491.47,216.14;357.11,349.63" z_order="0">
+    </points>
+    <box label="FHP" source="manual" occluded="0" xtl="330.36" ytl="25.44" xbr="688.41" ybr="401.30" z_order="0">
+    </box>
+  </image><image id="30" name="MM17.png" width="1402" height="1122">
+    <points label="FHP" source="manual" occluded="0" points="781.61,251.31;884.19,241.58;1024.55,374.07" z_order="0">
+    </points>
+    <box label="FHP" source="manual" occluded="0" xtl="696.86" ytl="42.55" xbr="1076.42" ybr="422.10" z_order="0">
+    </box>
+  </image><image id="31" name="MM18.png" width="1402" height="1122">
+    <points label="FHP" source="manual" occluded="0" points="649.25,254.00;546.76,242.38;399.07,372.42" z_order="0">
+    </points>
+    <box label="FHP" source="manual" occluded="0" xtl="353.78" ytl="37.21" xbr="734.11" ybr="434.14" z_order="0">
+    </box>
+  </image><image id="32" name="MM2.png" width="1313" height="1198">
+    <box label="FHP" source="manual" occluded="0" xtl="290.05" ytl="13.09" xbr="707.40" ybr="385.80" z_order="0">
+    </box>
+    <points label="FHP" source="manual" occluded="0" points="597.50,210.33;488.24,193.48;345.14,316.91" z_order="0">
+    </points>
+  </image><image id="33" name="MM3.png" width="1402" height="1122">
+    <points label="FHP" source="manual" occluded="0" points="561.00,201.10;453.39,229.00;367.20,373.48" z_order="0">
+    </points>
+    <box label="FHP" source="manual" occluded="0" xtl="303.41" ytl="38.16" xbr="630.92" ybr="436.21" z_order="0">
+    </box>
+  </image><image id="34" name="MM4.png" width="1408" height="768">
+    <points label="FHP" source="manual" occluded="0" points="559.51,248.25;479.16,219.49;324.86,304.86" z_order="0">
+    </points>
+    <box label="FHP" source="manual" occluded="0" xtl="301.12" ytl="76.59" xbr="655.39" ybr="341.80" z_order="0">
+    </box>
+  </image><image id="35" name="MM5.png" width="1402" height="1122">
+    <box label="FHP" source="manual" occluded="0" xtl="372.26" ytl="39.12" xbr="689.02" ybr="406.08" z_order="0">
+    </box>
+    <points label="FHP" source="manual" occluded="0" points="615.16,218.83;515.52,219.83;409.40,340.89" z_order="0">
+    </points>
+  </image><image id="36" name="MM6.png" width="1402" height="1122">
+    <box label="FHP" source="manual" occluded="0" xtl="543.92" ytl="49.62" xbr="1089.59" ybr="452.87" z_order="0">
+    </box>
+    <points label="FHP" source="manual" occluded="0" points="686.55,326.59;791.18,258.84;1011.39,288.73" z_order="0">
+    </points>
+  </image><image id="37" name="MM7.png" width="1402" height="1122">
+    <box label="FHP" source="manual" occluded="0" xtl="339.70" ytl="60.43" xbr="833.50" ybr="423.05" z_order="0">
+    </box>
+    <points label="FHP" source="manual" occluded="0" points="723.81,299.44;613.65,249.57;426.83,304.65" z_order="0">
+    </points>
+  </image><image id="38" name="MM8.png" width="1402" height="1122">
+    <points label="FHP" source="manual" occluded="0" points="636.36,268.93;534.33,223.06;375.13,332.20" z_order="0">
+    </points>
+    <box label="FHP" source="manual" occluded="0" xtl="331.51" ytl="59.33" xbr="738.19" ybr="399.65" z_order="0">
+    </box>
+  </image><image id="39" name="MM9.png" width="1402" height="1122">
+    <points label="FHP" source="manual" occluded="0" points="653.20,325.70;561.47,269.82;391.78,370.01" z_order="0">
+    </points>
+    <box label="FHP" source="manual" occluded="0" xtl="348.33" ytl="115.40" xbr="756.56" ybr="427.97" z_order="0">
+    </box>
+  </image></annotations>
